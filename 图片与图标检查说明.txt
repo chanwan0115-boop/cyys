@@ -1,0 +1,10 @@
+图片与图标检查说明
+
+推荐：双击“单文件版/双击打开-完整网页.html”。图片、样式与脚本已全部内嵌，不需要另外的 assets 文件夹。
+
+分文件版：index.html、style.css、script.js 与 assets 文件夹须在同一级目录。
+assets/drink-youlan.webp 是相对 index.html 的图片路径。请完整解压，不要只复制代码而遗漏图片文件。
+
+http://www.w3.org/2000/svg 是 SVG 命名空间，不是图片下载地址。保留整个 <svg>…</svg> 区块，包括 path/circle 等路径代码。不要将这个地址填入 img 的 src。
+
+原包图片已解码检查；SVG 已通过 XML 解析检查。未检查用户电脑上的文件改动。

@@ -1,0 +1,9 @@
+茶颜悦色 · 原生 HTML/CSS 版本
+
+1. 完整解压，用 VS Code 打开文件夹。
+2. 双击 index.html 即可在浏览器预览，也可使用 Live Server。
+3. index.html 是完整页面；style.css 是完整样式；script.js 是交互逻辑与弹窗数据；assets 是配图。
+4. 修改后保存，刷新浏览器即可。无需 npm install，无需 Node.js。
+5. 手工复制时保持上述文件名，并将 assets 文件夹放在同一目录。
+6. 修改饮品信息时，同步修改 index.html 中的卡片与 script.js 中的 siteData 数据。
+7. 产品、价格、评价仍为概念展示内容，未连接订单或支付服务。地图按钮打开外部地图查询。
